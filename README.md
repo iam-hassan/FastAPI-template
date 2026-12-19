@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@s3rius](https://github.com/s3rius) in [s3rius/FastAPI-template](https://github.com/s3rius/FastAPI-template).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 [![version](https://img.shields.io/pypi/v/fastapi_template?style=for-the-badge)](https://pypi.org/project/fastapi-template/)
 [![downloads](https://img.shields.io/pypi/dm/fastapi_template?style=for-the-badge&color=blue)](https://pypistats.org/packages/fastapi-template)
 <div align="center">
